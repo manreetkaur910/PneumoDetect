@@ -1,0 +1,36 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+__MACOSX/
+._*
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Dataset images
+data/chest_xray/chest_xray/
+data/chest_xray/train/
+data/chest_xray/test/
+data/chest_xray/val/
+
+# Windows shortcuts
+*.lnk
+
+# Temporary files
+*.log
+.ipynb_checkpoints/
